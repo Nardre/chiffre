@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.csv
+*.idx3-ubyte
+*.idx1-ubyte
+.DS_Store
+*.egg-info/
